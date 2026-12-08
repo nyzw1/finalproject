@@ -9,3 +9,29 @@ body {
 	padding: 2rem 0 6rem;
 }
 
+p {
+	font-size: 1.2rem;
+	line-height: 1.6;
+	margin:0;
+}
+
+.grid-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	color: #050508;
+	padding: 1rem 3rem;
+}
+
+#logo {
+	font-family: 'Playfair Display', serif;
+	font-weight: bold;
+	font-size: 2rem;
+	line-height: 1.5;
+}
+
+.note {
+	font-family: 'Space Mono' serif;
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #8c8c94
+}
