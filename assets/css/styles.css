@@ -7,11 +7,12 @@ body {
 	max-width: 50rem; 
 	margin: 0 auto;
 	padding: 2rem 0 6rem;
+	line-height: 1.6;
 }
 
 p {
 	font-size: 1.2rem;
-	line-height: 1.6;
+	line-height: 2.2;
 	margin:0;
 }
 
@@ -45,3 +46,23 @@ h1 {
 	color: #8c8c94
 }
 
+.my-work {
+	height:25rem;
+	overflow: hidden;
+	border:3px solid #00f0ff;
+	display:block;
+	margin-bottom: .5rem;
+}
+
+.my-work img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+article strong {
+	font-family: 'Space Mono', serif;
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #00f0ff;
+}
