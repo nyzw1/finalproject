@@ -1,5 +1,11 @@
 /* styles.css */
 
-* {
-	font-family: Arial;
+body {
+	background-color: #050508;
+	font-family: 'Libre Baskerville', serif;
+	color: #FFFFFF;
+	max-width: 50rem; 
+	margin: 0 auto;
+	padding: 2rem 0 6rem;
 }
+
