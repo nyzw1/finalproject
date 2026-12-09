@@ -62,3 +62,24 @@ function glitch(word, newWord) {
 function randomNumber(min, max) {
     return Math.floor(Math.random() * (max - min + 1)) + min;
 }
+
+
+let ads = document.querySelectorAll(".ad");
+let adNumber = 0;
+window.addEventListener("load", function() {
+    setTimeout(showAd, randomNumber(10000, 15000));
+});
+
+function showAd() {
+  if (adNumber >= ads.length) {
+        return;
+    }
+
+    let ad = ads[adNumber];
+    ad.style.display = "block";
+     ad.style.left = randomNumber(0, Math.max(0, window.innerWidth - ad.offsetWidth)) + "px";
+    ad.style.top = randomNumber(0, Math.max(0, window.innerHeight - ad.offsetHeight)) + "px";
+
+    adNumber++;
+     setTimeout(showAd, randomNumber(10000, 15000));
+}
