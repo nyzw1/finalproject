@@ -20,3 +20,18 @@ let newWords = [
     "on vacation",
     "removed"
 ];
+
+words.forEach(function(word, index) {
+    let paragraph = word.parentElement;
+
+    paragraph.addEventListener("mouseover", function() {
+        if (word.classList.contains("glitched")) {
+            return;
+
+        }
+
+        word.classList.add("glitched");
+        glitch(word, newWords[index]);
+
+    });
+});
