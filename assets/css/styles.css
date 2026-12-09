@@ -16,6 +16,11 @@ p {
 	margin:0;
 }
 
+article p {
+	text-indent: 2rem;
+	margin-bottom: 1.5rem;
+}
+
 h1 {
 	font-family: 'Playfair Display', serif;
 	font-weight: regular;
@@ -62,7 +67,7 @@ h1 {
 
 article strong {
 	font-family: 'Space Mono', serif;
-	font-size: 1rem;
+	font-size: 1.3rem;
 	line-height: 1.5;
 	color: #00f0ff;
 }
