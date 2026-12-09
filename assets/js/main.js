@@ -1,7 +1,7 @@
 // main.js
 
 let words = document.querySelectorAll("article strong");
-let symbols = "!@#$%^&*()X:J";
+let letters = "!@#$%^&*()X:J";
 
 let newWords = [
     "relax",
@@ -35,3 +35,30 @@ words.forEach(function(word, index) {
 
     });
 });
+
+function glitch(word, newWord) {
+    let iteration = 0;
+
+    let interval = setInterval(function() {
+        word.innerText = newWord
+            .split("")
+            .map(function(letter, index) {
+                if (index < iteration) {
+                    return newWord[index];
+                }
+
+                return letters[randomNumber(0, letters.length - 1)];
+            })
+            .join("");
+
+        if (iteration >= newWord.length) {
+            clearInterval(interval);
+        }
+
+        iteration += 1 / 3;
+    }, 30);
+}
+
+function randomNumber(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+}

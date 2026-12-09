@@ -71,3 +71,11 @@ article strong {
 	line-height: 1.5;
 	color: #00f0ff;
 }
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px));
+    background: #00f0ff;
+    color: #050508;
+    padding: 1.25rem 3rem;
+}
